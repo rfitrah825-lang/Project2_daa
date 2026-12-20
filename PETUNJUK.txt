@@ -1,0 +1,28 @@
+PETUNJUK MENJALANKAN PROGRAM NOMOR 2
+
+Isi folder:
+1. knapsack_dp.py              -> solusi Dynamic Programming
+2. knapsack_backtracking.py    -> solusi Backtracking
+3. disaster_allocation_items_S5_2000.csv -> data barang yang digunakan
+
+Simpan ketiga file dalam folder yang sama.
+Jalankan dari terminal:
+    python knapsack_dp.py
+    python knapsack_backtracking.py
+
+Kedua program akan meminta:
+- Kapasitas truk (W) dalam kg.
+- Jumlah barang yang ingin diuji.
+
+Untuk membandingkan hasil kedua algoritma secara adil, masukkan kapasitas W
+serta jumlah barang yang SAMA pada kedua program. Mulailah dari 15 atau 20
+barang. Backtracking sederhana memiliki kemungkinan mencoba banyak cabang,
+sehingga tidak cocok dijalankan langsung pada seluruh 2.000 barang.
+
+Kolom CSV yang dipakai:
+- item_id
+- weight_kg
+- urgency_value
+
+Kolom mandatory_partner_id dan forbidden_partner_id belum diterapkan karena
+fokus kode ini adalah batas kapasitas berat (W), sesuai fokus soal.
